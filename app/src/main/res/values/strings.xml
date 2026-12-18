@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string-array name="potrawy">   <!--ListView 1-->
+        <item>Barszcz</item>
+        <item>Uszka</item>
+        <item>Makówka</item>
+        <item>Sernik</item>
+        <item>Karp Smażony</item>
+    </string-array>
+</resources>
